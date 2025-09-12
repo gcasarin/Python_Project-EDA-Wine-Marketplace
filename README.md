@@ -20,10 +20,10 @@
 Imagine wanting to create a *data-driven marketplace* that connects small local producers with wine lovers worldwide. The core of this project is the analysis of **two vast datasets, containing roughly 300,000 wine reviews**, with details on variety, origin, vineyard, price, and description.
 
 The main goal of this exploratory data analysis (EDA) is to unveil the secrets hidden within this data. I've delved deep to:
-- Identify trends: Discovering the most popular wine varieties and vineyards and how prices behave for the most common types.
-- Evaluate quality: Analyzing wines with the highest scores, especially those that achieved a perfect score of 100, and comparing performance across different countries, regions, and vintages.
-- Uncover hidden gems: I searched for wines with the best quality-price ratio, also allowing for personalized searches based on keywords in the description or recommendations from top sommeliers.
-- Spot outliers: I examined the price distribution to better understand the market and identify any outliers that could distort the perception of value.
+- *Identify trends*: Discovering the most popular wine varieties and vineyards and how prices behave for the most common types.
+- *Evaluate quality*: Analyzing wines with the highest scores, especially those that achieved a perfect score of 100, and comparing performance across different countries, regions, and vintages.
+- *Uncover hidden gems*: I searched for wines with the best quality-price ratio, also allowing for personalized searches based on keywords in the description or recommendations from top sommeliers.
+- *Spot outliers*: I examined the price distribution to better understand the market and identify any outliers that could distort the perception of value.
 
 The insights gained from this analysis form the foundation for defining the marketplace's sales strategy, ensuring its success and offering users a unique and personalized experience. This project is a concrete example of how data analysis can turn an idea into a winning business reality.
 
@@ -43,7 +43,7 @@ Datasets features are about informations on wines reviewed, such as the country 
 
 ### Tools
 
-- Python: Data Cleaning, Exploratory Data Analysis, Data Visualisation
+- Python - Data Cleaning, Exploratory Data Analysis, Data Visualisation
 
 
 
@@ -59,8 +59,8 @@ Datasets features are about informations on wines reviewed, such as the country 
   
 ### Data Cleaning and Preparation
 
-In the initial data preparation phase, we performed Data cleaning and formatting with Power Query in Microsoft Excel - before importing it in PostgreSQL.
-You can find cleaned datasets [[here]](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/tree/main/Clean_datasets).
+In the initial data preparation phase, we performed data cleaning and formatting, removing duplicated records and useless for the analysis columns.
+We created a unique dataframe merging the two cleaned datasets.
 
 
 
