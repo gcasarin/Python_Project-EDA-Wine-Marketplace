@@ -6,7 +6,7 @@
 - [Project Overview](#project-overview)
 - [Data Sources](#data-sources)
 - [Tools](#tools)
-- [Techniques Used](#techniques-used)
+- [Libraries Used](#libraries-used)
 - [Data Cleaning and Preparation](#data-cleaning-and-Preparation)
 - [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Analysis Results ](#analysis-results)
@@ -30,31 +30,30 @@ The insights gained from this analysis form the foundation for defining the mark
 ![(https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q6.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/vino.jpg)
 
 
-EDITA DA QUI!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 ### Data Sources
 
-To analyze and compare countries on key topics like economy, population, and CO₂ emissions, I got access to several datasets.
-- The main dataset is the 'Global Country Information Dataset', which contains 2023 data on economic, demographic, and environmental indicators.
-- 'Global Data on Sustainable Energy': This dataset provides a deeper look into how various countries have progressed on sustainable energy.
-- 'Global Missing Migrants Dataset': This dataset offers data on missing migrants globally.
+The data used for the analysis have been taken by this Kaggle datasets [https://www.kaggle.com/datasets/zynicide/wine-reviews](https://www.kaggle.com/datasets/zynicide/wine-reviews). More in detail:
+
+- winemag-data-130k-v2.csv, which contains 10 columns and 130k rows of wine reviews.
+- winemag-data_first150k.csv, which contains 10 columns and 150k rows of wine reviews.
+
+Datasets features are about informations on wines reviewed, such as the country that the wine is from, the wine designation, the number of points WineEnthusiast rated the wine on a scale of 1-100, the cost for a bottle of the wine, etc...
 
 
 
 ### Tools
 
-- Excel - Data Cleaning
-- PostgreSQL - Data Analysis
+- Python: Data Cleaning, Exploratory Data Analysis, Data Visualisation
 
 
 
-### Techniques Used
+### Libraries Used
 
-- CTE (Common Table Expression)
-- Subqueries
-- Views
-- Window Functions (aggregate/ranking window functions)
-- Joins
+- Pandas
+- Numpy
+- Matplotlib
+- Seaborn
+- Plotly
 
 
   
