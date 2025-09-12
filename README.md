@@ -27,7 +27,7 @@ The main goal of this exploratory data analysis (EDA) is to unveil the secrets h
 
 The insights gained from this analysis form the foundation for defining the marketplace's sales strategy, ensuring its success and offering users a unique and personalized experience. This project is a concrete example of how data analysis can turn an idea into a winning business reality.
 
-![Q6-Chart](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q6.png)
+![(https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q6.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/vino.jpg)
 
 
 
