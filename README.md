@@ -17,7 +17,7 @@
 
 ### Project Overview
 
-Imagine wanting to create a data-driven marketplace that connects small local producers with wine lovers worldwide. The core of this project is the analysis of two vast datasets, containing roughly 300,000 wine reviews, with details on variety, origin, vineyard, price, and description.
+Imagine wanting to create a *data-driven marketplace* that connects small local producers with wine lovers worldwide. The core of this project is the analysis of **two vast datasets, containing roughly 300,000 wine reviews**, with details on variety, origin, vineyard, price, and description.
 
 The main goal of this exploratory data analysis (EDA) is to unveil the secrets hidden within this data. I've delved deep to:
 - Identify trends: Discovering the most popular wine varieties and vineyards and how prices behave for the most common types.
@@ -30,6 +30,7 @@ The insights gained from this analysis form the foundation for defining the mark
 ![(https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q6.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/vino.jpg)
 
 
+EDITA DA QUI!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ### Data Sources
 
