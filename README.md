@@ -7,10 +7,9 @@
 - [Data Sources](#data-sources)
 - [Tools](#tools)
 - [Libraries Used](#libraries-used)
-- [Data Cleaning and Preparation](#data-cleaning-and-Preparation)
+- [Data Cleaning and Manipulation](#data-cleaning-and-manipulation)
 - [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Analysis Results ](#analysis-results)
-- [Limitations](#limitations)
 - [Links and Sources](#links-and-sources)
 
 
@@ -27,7 +26,7 @@ The main goal of this exploratory data analysis (EDA) is to unveil the secrets h
 
 The insights gained from this analysis form the foundation for defining the marketplace's sales strategy, ensuring its success and offering users a unique and personalized experience. This project is a concrete example of how data analysis can turn an idea into a winning business reality.
 
-![(https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q6.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/vino.jpg)
+![wine-picture](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/vino.jpg)
 
 
 ### Data Sources
@@ -37,7 +36,7 @@ The data used for the analysis have been taken by this Kaggle datasets [https://
 - winemag-data-130k-v2.csv, which contains 10 columns and 130k rows of wine reviews.
 - winemag-data_first150k.csv, which contains 10 columns and 150k rows of wine reviews.
 
-Datasets features are about informations on wines reviewed, such as the country that the wine is from, the wine designation, the number of points WineEnthusiast rated the wine on a scale of 1-100, the cost for a bottle of the wine, etc...
+Datasets features are about informations on wines reviewed, such as the country the wine is from, the wine designation, the number of points WineEnthusiast rated the wine on a scale of 1-100, the cost for a bottle of the wine, etc...
 
 
 
@@ -57,47 +56,40 @@ Datasets features are about informations on wines reviewed, such as the country 
 
 
   
-### Data Cleaning and Preparation
+### Data Cleaning and Manipulation
 
 In the initial data preparation phase, we performed data cleaning and formatting, removing duplicated records and useless for the analysis columns.
-We created a unique dataframe merging the two cleaned datasets.
+We created a unique dataframe merging the two cleaned datasets. Later, we extracted the vintage of the bottle from the column 'Title' (which describes the wine label), and created a new feature named 'Vintage', usefull for the analysis.
 
 
 
----------------------------------------------------------------------------------------------------------------------------------------------------
 ### Exploratory Data Analysis
 
-EDA involved exploring the data to answer key questions, such as:
+The first part of data exploration focused on identifying the statistical features of the dataset, analyzing elements such as the distribution of prices and scores of the reviewed wines (univariate analysis) and the correlation between variables like the wine score and its price (data correlation).
 
-- Q1. "What are the top 10 countries that emitted the highest percentage of global CO₂ in 2023?"
-- Q2. "Is there a correlation between CO₂ emissions and the amount of agricultural land in a country?"
-- Q3. "Assessment of the impact of fossil fuel energy and clean energy (nuclear and renewables) on CO₂ emissions, averaged over the last 10 years."
-- ...
-- Q7. "Comparison between average GDP growth and average energy consumption per capita growth from 2000 to 2020."
-- ...
-- Q10. "Comparison of population aging between developed and developing countries."
-- ...
-- Q12. "Correlation between a country's economy and its healthcare situation."
-- ...
-- Q13.2 "Number of victims and missing migrants per year, divided by category."
-- ...
+Even with the insights gained from this preliminary phase, the subsequent analysis focused on answering project-specific questions, such as:
+
+- What are the top-rated wines by producing country?
+- What is the average bottle price for the top 10 wine varieties?
+- What are the best wines by vintage?
+- What are the best value-for-money wines (with selectable price)?
+- What are the best wines containing a certain keyword (e.g., 'dry') in the description?
+
+To get easily interpretable and visually impactful answers from the data, plots were created using the matplotlib libraries.
   
 
 
 ### Analysis Results 
 
-The answers to the various analysis questions are within the [[SQL script]](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/SQL_Project-Global_Sustainable_Developement.sql), at the end of each query used to extract the necessary data. The resulting charts/tables from the various queries are also stored in this [[folder]](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/tree/main/Charts). 
+Charts can be used to get business insights for the marketplace, such as high-demand products and trending categories. You find them inside the [[Notebook]](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project-EDA-Wine-Marketplace.zip).
 
-![Q5-Chart](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png)
-![Q13.2-Chart](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q13.2.png)
-
-### Limitations
-
-Missing values spotted on 'Global Data on Sustainable Energy' dataset to be cleaned.
+![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/variet%C3%A0_vini_recensiti.png)
+![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q13.2.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/Migliori_vini_per_paese.png)
+![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png)
 
 
 
 ### Links and Sources
-[SQL script](https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/SQL_Project-Global_Sustainable_Developement.sql)
+[[Notebook]](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project-EDA-Wine-Marketplace.zip)
 
 [[Data Analytics Master-Start2Impact University]](https://www.start2impact.it/master/data-science-analytics/)
