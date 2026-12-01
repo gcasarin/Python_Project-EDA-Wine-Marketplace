@@ -92,6 +92,6 @@ Charts can be used to get business insights for the marketplace, such as high-de
 
 
 ### Links and Sources
-[[Notebook]](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project-EDA-Wine-Marketplace.zip)
+[[Notebook in Google Colab]](https://github.com/gcasarin/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project_EDA_Wine_Marketplace.ipynb)
 
 [[Data Analytics Master-Start2Impact University]](https://www.start2impact.it/master/data-science-analytics/)
