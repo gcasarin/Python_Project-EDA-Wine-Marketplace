@@ -26,7 +26,7 @@ The main goal of this exploratory data analysis (EDA) is to unveil the secrets h
 
 The insights gained from this analysis form the foundation for defining the marketplace's sales strategy, ensuring its success and offering users a unique and personalized experience. This project is a concrete example of how data analysis can turn an idea into a winning business reality.
 
-![wine-picture](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/vino.jpg)
+![wine-picture](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/vino.jpg)
 
 
 ### Data Sources
@@ -83,11 +83,11 @@ To get easily interpretable and visually impactful answers from the data, plots 
 
 Charts can be used to get business insights for the marketplace, such as high-demand products and trending categories. You find them inside the [[Notebook]](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project-EDA-Wine-Marketplace.zip).
 
-![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q13.2.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/Migliori_vini_per_paese.png)
+![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q13.2.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Migliori_vini_per_paese.png)
 
-![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/variet%C3%A0_vini_recensiti.png)
+![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/variet%C3%A0_vini_recensiti.png)
 
-![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png)
+![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/correlazione_prezzo_punteggio.png)
 
 
 
