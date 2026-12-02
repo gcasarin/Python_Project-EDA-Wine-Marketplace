@@ -83,11 +83,11 @@ To get easily interpretable and visually impactful answers from the data, plots 
 
 Charts can be used to get business insights for the marketplace, such as high-demand products and trending categories. You find them inside the [[Notebook]](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Python_Project-EDA-Wine-Marketplace.zip).
 
-![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q13.2.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Migliori_vini_per_paese.png)
+![Best wines per country chart](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Migliori_vini_per_paese.png)
 
-![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/variet%C3%A0_vini_recensiti.png)
+![Wine strains Chart](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/variet%C3%A0_vini_recensiti.png)
 
-![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Resources/price_score_correlation.png)
+![Price Score Correlation Chart](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Resources/price_score_correlation.png)
 
 
 
