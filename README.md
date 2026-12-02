@@ -87,7 +87,7 @@ Charts can be used to get business insights for the marketplace, such as high-de
 
 ![https://github.com/GabryGit/SQL-Project-Global-sustainable-development/blob/main/Charts/Q5.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/variet%C3%A0_vini_recensiti.png)
 
-![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/correlazione_prezzo_punteggio.png)
+![https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/charts/correlazione_prezzo_punteggio.png](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Resources/price_score_correlation.png)
 
 
 
