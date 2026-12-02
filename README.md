@@ -87,7 +87,7 @@ Charts can be used to get business insights for the marketplace, such as high-de
 
 ![Wine strains Chart](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/variet%C3%A0_vini_recensiti.png)
 
-![Price Score Correlation Chart](https://github.com/GabryGit/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/Resources/price_score_correlation.png)
+![Price Score Correlation Chart](https://github.com/gcasarin/Python_Project-EDA-Wine-Marketplace/blob/main/Resources/price_score_correlation.png)
 
 
 
